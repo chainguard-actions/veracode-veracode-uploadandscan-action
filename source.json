@@ -4,13 +4,18 @@
   "version": "0.2.10",
   "commit_sha": "4e085f49ae0fba919fa0fb27cb1d4262284d9243",
   "url": "https://github.com/veracode/veracode-uploadandscan-action",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
   "harden_agent_version": "2",
   "node_artifact": {
-    "gcs_uri": "gs://prod-actions-node-artifacts/node-artifacts/veracode/veracode-uploadandscan-action/0.2.10/sha256-91fab569a18cf7820307072cd96f6b13722a37f53fcd8caff86d00d7c790a49c.tar.gz",
-    "sha256": "91fab569a18cf7820307072cd96f6b13722a37f53fcd8caff86d00d7c790a49c",
-    "size_bytes": 429376
+    "gcs_uri": "gs://patch-actions-node-artifacts/node-artifacts/veracode/veracode-uploadandscan-action/0.2.10/sha256-af829d4c5dd4e176a6fadf97c470d086fd36ee5f5d37a0e68792a9c456437960.tar.gz",
+    "sha256": "af829d4c5dd4e176a6fadf97c470d086fd36ee5f5d37a0e68792a9c456437960",
+    "size_bytes": 444906
+  },
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/veracode/veracode-uploadandscan-action/0.2.10/sha256-9c062cac1abae3630e147529eb2a2abe29d68fa53386e430f81727a7d3cf7aba.tar.gz",
+    "sha256": "9c062cac1abae3630e147529eb2a2abe29d68fa53386e430f81727a7d3cf7aba",
+    "size_bytes": 3371
   }
 }
